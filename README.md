@@ -1,5 +1,4 @@
 # 7b) Implemenatation of go-back-n protocol - Selective repeat
-
 📡 Implementation of Go-Back-N Protocol – Selective Repeat
 
 🎯 Aim
@@ -62,7 +61,7 @@ void main() {
 }
 
 🖥️ Sample Output
-<img width="1236" height="1108" alt="code block 2" src="https://github.com/user-attachments/assets/49621d52-6eda-4d7e-85e0-49a6ad75a1d6" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f34f558b-9422-4811-a68e-94adf8a0d78e" />
 
 ✅ Result
 
